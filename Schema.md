@@ -73,7 +73,6 @@
 | `updated_at`      | datetime      |   not null |
 
 * `user_id` references `users`
-* `shelter_id` references `shelter`
 * `dog_id` references `dog`
 * index on `[:user_id, :shelter_id, :dog_id] unique: true`
 
