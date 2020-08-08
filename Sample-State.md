@@ -33,7 +33,7 @@
         description: "Adopt me",
         name: "Sam",
         age: 2,
-        color: "Black"
+        color: "Black",
         views: 456,
         adopted: false,     
       },
