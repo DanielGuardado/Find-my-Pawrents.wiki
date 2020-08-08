@@ -1,5 +1,5 @@
 # MVP List
-Find my Pawrent's goal is to connect  shelters into the modern world by creating a platform that connects Users directly with shelters from anywhere in the US.
+Find my Pawrents goal is to connect  shelters into the modern world by creating a platform that connects Users directly with shelters from anywhere in the US.
 
 ***
 1. ### Hosting on Heroku (8/10/20)
