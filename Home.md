@@ -1,2 +1,6 @@
 # Find my Pawrents
-There are 70 million stray animals living in the US as we speak, shelters are some of the most unfunded organizations. Woofderful Match’s goal is to connect shelters into the modern world by creating a platform that connects Users directly with shelters from anywhere in the US.
+* [MVP List](https://github.com/DanielGuardado/Woofderful-Match/wiki/MVP-List)
+* [Schema](https://github.com/DanielGuardado/Woofderful-Match/wiki/Schema)
+* [Sample State](https://github.com/DanielGuardado/Woofderful-Match/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/DanielGuardado/Woofderful-Match/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/DanielGuardado/Woofderful-Match/wiki/Backend-Routes)
