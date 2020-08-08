@@ -71,10 +71,10 @@
         id: 55,
         user_id: 3,
         dog_id: 2,
-        date: "4/12/2021"
+        date: "4/12/2021",
         time: "7:40",
         description: "OMG SO CUTE",
-        question: "What's hi's favorite dog toy??"
+        question: "What's hi's favorite dog toy??",
       },
       69: {
         id: 69,
@@ -102,8 +102,8 @@
   },
   errors: {
     login: ["Incorrect account or password"],
-    loggedOut: ["Log in to LitTok"]
+    loggedOut: ["Log in to LitTok"],
   },
-  session: { currentUserId: 13 }
+  session: { currentUserId: 13 },
 }
 ```
