@@ -48,7 +48,9 @@
 | `name` | string      |  not null   |
 | `age` | integer      | not null  |
 | `color` | string      |  not null   |
+| `breed` | string      |  not null   |
 | `views` | integer      |  not null   |
+| `strength` | string      |  not null   |
 | `adopted` | boolean      |  not null, default: false   |
 | `created_at`      | datetime | not null |
 | `updated_at`      | datetime      |   not null |
