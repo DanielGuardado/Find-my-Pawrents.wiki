@@ -43,7 +43,7 @@
         description: "I'm cute and cuddly",
         name: "Polly",
         age: 4,
-        color: "White"
+        color: "White",
         views: 46,
         adopted: false, 
       },
