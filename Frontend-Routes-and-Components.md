@@ -19,11 +19,11 @@ These routes will be rendered in the Main Content.
 - /signup
   - SessionForm
   - ShelterSessionForm
--  /new
+- /new
   - NewDogForm
--  /dogs
+- /dogs
   - DogIndex
--  /dog/:dogid
+- /dog/:dogid
   - DogShow
   - DogForm
   - DogAppointmentForm
