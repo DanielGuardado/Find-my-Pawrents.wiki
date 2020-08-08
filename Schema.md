@@ -64,7 +64,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      |   not null, indexed, foreign key |
-| `shelter_id` | integer      |  not null, indexed  |
+| `dog_id` | integer      |  not null, indexed  |
 | `date`      | date | not null |
 | `time`      | time | not null |
 | `description`      | string | optional |
