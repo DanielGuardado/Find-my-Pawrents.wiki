@@ -17,7 +17,7 @@ Find my Pawrents goal is to connect  shelters into the modern world by creating 
 * Shelter accounts will be able to accept/deny dog appointments.
 
 ***
-4. Dogs(8/11/20)
+4. ###Dogs(8/11/20)
 * All dogs available for adoption will be displayed on the index page.
 * Each dog show page will have a picture/description/name/age/color.
 * Each dog will have a show page that also displays the number of times this dog has been viewed.
