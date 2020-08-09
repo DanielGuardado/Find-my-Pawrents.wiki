@@ -7,6 +7,12 @@ Responsible for organizing the group and keeping everyone on track.
 
 ***
 
+### Lead Asst - Lauren Lee
+Responsible for assisting in any part of the project that requires attention.
+* Ability to partner with whichever lead needs the most assistance.
+
+***
+
 ### Backend Lead - Gabe Byrne
 Responsible for the Node, Express and MongoDB part of the stack.
 * Database
@@ -24,12 +30,6 @@ Responsible for React part of the stack.
 
 ***
 
-### Frontend/Backend Asst - Lauren Lee
-Responsible for assisting in any part of the project that requires attention.
-* Help with frontend
-* Help with backend
-
-***
 
 ### Day 0 (8/9/20)
 * Build skeleton - Gabe
