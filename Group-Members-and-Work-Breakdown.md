@@ -35,6 +35,7 @@ Responsible for React part of the stack.
 * Build skeleton - Gabe
 * Get backend user auth and Shelter auth - Dan/Gabe
 * Draft website design - All
+* Work on design docs - Dan
 
 ### Day 1 (8/10/20)
 * Frontend ready to start working on user auth - Jin
