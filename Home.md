@@ -1,5 +1,6 @@
 # Find my Pawrents
-* [MVP List](https://github.com/DanielGuardado/Woofderful-Match/wiki/MVP-List)
+* [Background and Overview
+](https://github.com/DanielGuardado/Woofderful-Match/wiki/MVP-List)
 * [Schema](https://github.com/DanielGuardado/Woofderful-Match/wiki/Schema)
 * [Sample State](https://github.com/DanielGuardado/Woofderful-Match/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/DanielGuardado/Woofderful-Match/wiki/Frontend-Routes-and-Components)
