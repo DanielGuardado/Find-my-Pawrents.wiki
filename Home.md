@@ -1,6 +1,6 @@
 # Find my Pawrents
 * [Background and Overview
-](Background and Overview)
-* [Functionality and MVP](https://github.com/DanielGuardado/Woofderful-Match/wiki/Schema)
+](https://github.com/DanielGuardado/Find-my-Pawrents/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/DanielGuardado/Find-my-Pawrents/wiki/Functionality-and-MVP)
 * [Group Members and Work Breakdown](https://github.com/DanielGuardado/Woofderful-Match/wiki/Sample-State)
 * [Technologies and Technical Challenges](https://github.com/DanielGuardado/Woofderful-Match/wiki/Frontend-Routes-and-Components)
