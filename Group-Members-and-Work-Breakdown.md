@@ -29,6 +29,8 @@ Responsible for assisting in any part of the project that requires attention.
 * Help with frontend
 * Help with backend
 
+***
+
 ### Day 0 (8/9/20)
 * Build skeleton - Gabe
 * Get backend user auth and Shelter auth - Dan/Gabe
