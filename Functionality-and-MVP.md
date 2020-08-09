@@ -1,7 +1,4 @@
 # MVP List
-Find my Pawrents goal is to connect  shelters into the modern world by creating a platform that connects Users directly with shelters from anywhere in the US.
-
-***
 1. ### Hosting on Heroku (8/10/20)
 
 ***
@@ -33,19 +30,20 @@ Find my Pawrents goal is to connect  shelters into the modern world by creating 
 * Users will also have the ability to ask questions about the dog that will be displayed on the dogs show page.
 
 *** 
-6. ### Comments (8/13/20)
-* Every dog show page will have a comments section.
-* Logged in users will have the ability to comment.
-* Users will have the ability to delete their own comments.
-* Users will have the ability to edit their comments.
+6. ### Likes(8/13/20)
+* Users will have the ability to 'like' dogs.
+* Dogs will display the number of likes they have.
+* Dogs will get custom messages based on how many likes they have.
+
 
 ***
 7. ### Production README(8/14/20)
 ***
-8. ### Likes(BONUS)
-* Users will have the ability to 'like' dogs.
-* Dogs will display the number of likes they have.
-* Dogs will get custom messages based on how many likes they have.
+8. ### Comments (BONUS)
+* Every dog show page will have a comments section.
+* Logged in users will have the ability to comment.
+* Users will have the ability to delete their own comments.
+* Users will have the ability to edit their comments.
 
 9. ### Follows(BONUS)
 * Users will have the ability to 'follow' dogs.
