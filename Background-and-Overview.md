@@ -1,0 +1,2 @@
+### There are 70 million stray animals living in the US as we speak
+Shelters are some of the most unfunded organizations, Find my Pawrents goal is to connect shelters into the modern world by creating a platform that connects users directly with shelters from anywhere in the US. Users will have the ability to fill out a form to schedule a visit with the dogs and shelters will have ability to review applications from potential adopters.
